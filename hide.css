@@ -1,0 +1,9 @@
+.box_prod:has(.box_prod_label_sponsored) { display: none !important; }
+
+div.sm-admgnr-unit,
+.mmv.mmv_mainbox,
+.mmv.mmv_leaderboard,
+.mmv_list_spacer { display: none !important; }
+
+html.lm-hide-new #search_tabs_elastic li.group2,
+html.lm-hide-new #search_tabs_elastic li.group3 { display: none !important; }
